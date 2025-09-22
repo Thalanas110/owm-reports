@@ -1,0 +1,12 @@
+[
+  {
+    "received_at": 1758524625322,
+    "payload": {
+      "alert": {
+        "id": "test-owm-2",
+        "sender": "PAGASA",
+        "description": "Second test alert"
+      }
+    }
+  }
+]
